@@ -56,3 +56,4 @@ gcc main.c -o main
 This project shows that while programming languages differ in syntax and structure, they all follow the same logical principles when solving problems.
 "# StudentRegistrationChecker" 
 "# StudentRegistrationChecker" 
+"# StudentRegistrationChecker" 
